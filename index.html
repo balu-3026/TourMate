@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TourMate - Explore Your World</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        crossorigin=""
+    >
+
+    <!-- Leaflet Routing Machine CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css"
+    >
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">TourMate</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <h1>Explore the World with TourMate</h1>
+
+            <p>
+                Discover amazing places, explore nearby attractions
+                and plan your next adventure.
+            </p>
+
+            <!-- Unified City Search -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search any city (e.g. London, Mumbai, Paris)"
+                    autocomplete="off"
+                >
+
+                <button type="button" id="searchBtn">
+                    Explore City
+                </button>
+
+                <button type="button" id="locationBtn">
+                    Detect My Location
+                </button>
+
+            </div>
+
+            <!-- Status Messages -->
+
+            <p id="locationMessage" aria-live="polite"></p>
+
+            <p id="searchMessage" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- EXPLORE SECTION -->
+
+        <section class="explore" id="explore">
+
+            <h2>Explore Destinations</h2>
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="categories">
+
+                <button class="category-btn active" data-category="All">
+                    All
+                </button>
+
+                <button class="category-btn" data-category="Tourist Place">
+                    Tourist Places
+                </button>
+
+                <button class="category-btn" data-category="Historical Place">
+                    Historical Places
+                </button>
+
+                <button class="category-btn" data-category="Lake">
+                    Lakes
+                </button>
+
+                <button class="category-btn" data-category="Museum">
+                    Museums
+                </button>
+
+                <button class="category-btn" data-category="Temple">
+                    Temples
+                </button>
+
+            </div>
+
+            <!-- RESULTS MESSAGE -->
+
+            <p id="resultsMessage" class="results-message">
+                Search for a city to explore famous attractions.
+            </p>
+
+            <!-- MAP -->
+
+            <div id="map"></div>
+
+            <!-- DESTINATION CARDS -->
+
+            <div
+                class="places-container"
+                id="placesContainer">
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- LEAFLET JAVASCRIPT -->
+
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        crossorigin="">
+    </script>
+
+    <!-- ROUTING MACHINE JAVASCRIPT -->
+
+    <script>
+        src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js">
+    </script>
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+    

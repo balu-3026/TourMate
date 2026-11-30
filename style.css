@@ -1,0 +1,562 @@
+
+/* =========================================
+   TOURMATE - COMPLETE STYLING
+   STEP 1 TO STEP 9
+========================================= */
+
+/* 1. RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. GENERAL BODY */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #222;
+}
+
+/* 3. NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 28px;
+    color: #087f8c;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #087f8c;
+}
+
+/* 4. HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #087f8c, #064e65);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* 5. SEARCH BOX */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    max-width: 750px;
+    margin: auto;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffb703;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background-color: #f4a900;
+}
+
+/* 6. GPS BUTTON */
+
+#locationBtn {
+    background-color: white;
+    color: #087f8c;
+}
+
+#locationBtn:hover {
+    background-color: #e0f2f1;
+}
+
+#locationMessage,
+#cityMessage {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 7. CITY SEARCH */
+
+.city-search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+#cityInput {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+#citySearchBtn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffb703;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#citySearchBtn:hover {
+    background-color: #f4a900;
+}
+
+#citySearchBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* 8. EXPLORE SECTION */
+
+.explore {
+    padding: 50px 8%;
+}
+
+.explore h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* 9. CATEGORY BUTTONS */
+
+.categories {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.categories button {
+    padding: 12px 22px;
+    border: 1px solid #087f8c;
+    border-radius: 25px;
+    background-color: white;
+    color: #087f8c;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.categories button:hover,
+.categories button.active {
+    background-color: #087f8c;
+    color: white;
+}
+
+/* 10. RESULTS MESSAGE */
+
+.results-message {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* 11. MAP */
+
+#map {
+    width: 100%;
+    height: 450px;
+    background-color: #e1e8ed;
+    border-radius: 12px;
+    border: 1px solid #d5dde3;
+    z-index: 1;
+}
+
+/* 12. DESTINATION CARDS CONTAINER */
+
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+/* 13. INDIVIDUAL DESTINATION CARD */
+
+.place-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e1e8ed;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.place-card h3 {
+    color: #087f8c;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* 14. CATEGORY LABEL */
+
+.place-category {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #e0f2f1;
+    color: #087f8c;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* 15. CARD DESCRIPTION */
+
+.place-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* 16. VIEW ON MAP BUTTON */
+
+.view-place-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #087f8c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-place-btn:hover {
+    background-color: #064e65;
+}
+
+/* 17. NO DESTINATIONS MESSAGE */
+
+.no-places {
+    grid-column: 1 / -1;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    color: #666;
+}
+
+/* 18. MAP POPUP */
+
+.place-popup {
+    min-width: 180px;
+}
+
+.place-popup h3 {
+    color: #087f8c;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.place-popup p {
+    margin-bottom: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* 19. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .places-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search-box,
+    .city-search-box {
+        flex-direction: column;
+    }
+
+    .search-box button,
+    #citySearchBtn {
+        width: 100%;
+    }
+
+    .explore {
+        padding: 35px 5%;
+    }
+
+    #map {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .categories {
+        gap: 10px;
+    }
+}
+
+/* STEP 9 - Dynamic Destination Cards */
+
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.place-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #dce5eb;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.place-card h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.place-category {
+    display: inline-block;
+    background: #e0f2f1;
+    color: #087f8c;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.place-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.view-map-btn {
+    padding: 12px 22px;
+    background: #087f8c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.view-map-btn:hover {
+    background: #065f6b;
+}
+
+.no-results {
+    padding: 20px;
+    color: #666;
+}
+
+@media (max-width: 900px) {
+    .places-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* DYNAMIC DESTINATION CARDS */
+
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.place-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e0e6ec;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+}
+
+.place-card h3 {
+    color: #087f8c;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.place-category {
+    display: inline-block;
+    background: #e0f2f1;
+    color: #087f8c;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.place-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.view-map-btn,
+.popup-direction-btn {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.view-map-btn:hover,
+.popup-direction-btn:hover {
+    background: #064e65;
+}
+
+.no-places {
+    grid-column: 1 / -1;
+    padding: 25px;
+    text-align: center;
+    color: #666;
+}
+
+#searchBtn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.leaflet-routing-container {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+    .places-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+}
